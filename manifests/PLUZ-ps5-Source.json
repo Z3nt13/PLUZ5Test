@@ -307,11 +307,11 @@
     },
     {
       "name": "PS5 Payload Manager",
-      "filename": "ps5-payload-manager_v0.6.3.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
+      "filename": "ps5-payload-manager_v0.6.4.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
       "backup_url": null,
       "description": "This is pldmgr itself -- the tool our manifest schema targets compatibility with.",
-      "version": "0.6.3",
+      "version": "0.6.4",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -319,7 +319,7 @@
       "category": "System Utility",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4"
+      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
     },
     {
       "name": "PS5 PKG Manager (itsPLK)",
@@ -483,11 +483,11 @@
     },
     {
       "name": "PS5Library Agent (rdiol12)",
-      "filename": "ps5library-agent_v0.2.92.elf",
-      "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.92/ps5library-agent.elf",
+      "filename": "ps5library-agent_v0.2.109.elf",
+      "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.109/ps5library-agent.elf",
       "backup_url": null,
       "description": "Console-side agent ELF for the PS5Library native storefront. Pairs with PS5Library.pkg. Provides the on-console backend that the storefront UI talks to. GPL-3.0.",
-      "version": "0.2.92",
+      "version": "0.2.109",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -495,7 +495,7 @@
       "category": "File Management",
       "author": "rdiol12",
       "author_url": "https://github.com/rdiol12",
-      "checksum": "f2f25588354f0f04945913fa8c9dcd5095a4904f1da2207150fba787fa758176"
+      "checksum": "e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1"
     },
     {
       "name": "websrv",

@@ -152,12 +152,12 @@
     "sha256": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212"
   },
   "ps5-payload-manager/default": {
-    "filename": "ps5-payload-manager_v0.6.3.elf",
-    "version": "0.6.3",
-    "tag": "v0.6.3",
-    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
-    "size": 2795992,
-    "sha256": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4"
+    "filename": "ps5-payload-manager_v0.6.4.elf",
+    "version": "0.6.4",
+    "tag": "v0.6.4",
+    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
+    "size": 2828760,
+    "sha256": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
   },
   "ps5-pkg-manager/default": {
     "filename": "ps5-pkg-manager_v1.5.1.elf",
@@ -240,12 +240,12 @@
     "sha256": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6"
   },
   "ps5library-agent/default": {
-    "filename": "ps5library-agent_v0.2.92.elf",
-    "version": "0.2.92",
-    "tag": "v0.2.92",
-    "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.92/ps5library-agent.elf",
-    "size": 13970344,
-    "sha256": "f2f25588354f0f04945913fa8c9dcd5095a4904f1da2207150fba787fa758176"
+    "filename": "ps5library-agent_v0.2.109.elf",
+    "version": "0.2.109",
+    "tag": "v0.2.109",
+    "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.109/ps5library-agent.elf",
+    "size": 13987584,
+    "sha256": "e6a77df6fca3e23e59bd9be65c2da9fb03e793a38902c66b4208ca29287a11a1"
   },
   "websrv/default": {
     "filename": "websrv_v0.34.elf",
