@@ -307,11 +307,11 @@
     },
     {
       "name": "PS5 Payload Manager",
-      "filename": "ps5-payload-manager_v0.6.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
+      "filename": "ps5-payload-manager_v0.6.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
       "backup_url": null,
       "description": "This is pldmgr itself -- the tool our manifest schema targets compatibility with.",
-      "version": "0.6.4",
+      "version": "0.6.5",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -319,7 +319,7 @@
       "category": "System Utility",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
     },
     {
       "name": "PS5 PKG Manager (itsPLK)",

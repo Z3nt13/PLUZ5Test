@@ -152,12 +152,12 @@
     "sha256": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212"
   },
   "ps5-payload-manager/default": {
-    "filename": "ps5-payload-manager_v0.6.4.elf",
-    "version": "0.6.4",
-    "tag": "v0.6.4",
-    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
-    "size": 2828760,
-    "sha256": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
+    "filename": "ps5-payload-manager_v0.6.5.elf",
+    "version": "0.6.5",
+    "tag": "v0.6.5",
+    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+    "size": 2861528,
+    "sha256": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
   },
   "ps5-pkg-manager/default": {
     "filename": "ps5-pkg-manager_v1.5.1.elf",
