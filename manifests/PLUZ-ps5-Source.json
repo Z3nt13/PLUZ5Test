@@ -147,11 +147,11 @@
     },
     {
       "name": "ELF Launcher (X-F1REBALL-X)",
-      "filename": "elf-launcher_v2.1.6.elf",
-      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.6/elf-launcher.elf",
+      "filename": "elf-launcher_v2.1.7.elf",
+      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf",
       "backup_url": null,
       "description": "port 1000",
-      "version": "2.1.6",
+      "version": "2.1.7",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -159,7 +159,7 @@
       "category": "File Management",
       "author": "X-F1REBALL-X",
       "author_url": "https://github.com/X-F1REBALL-X",
-      "checksum": "5c4a9c3146cf7ac14ce0dab35358eb5ab9cd17c647735d9fcd0932913ac2a9d2"
+      "checksum": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9"
     },
     {
       "name": "elfldr",
@@ -307,11 +307,11 @@
     },
     {
       "name": "PS5 Payload Manager",
-      "filename": "ps5-payload-manager_v0.6.5.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "filename": "ps5-payload-manager_v0.6.6.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
       "backup_url": null,
       "description": "This is pldmgr itself -- the tool our manifest schema targets compatibility with.",
-      "version": "0.6.5",
+      "version": "0.6.6",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -319,7 +319,7 @@
       "category": "System Utility",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
     },
     {
       "name": "PS5 PKG Manager (itsPLK)",

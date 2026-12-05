@@ -72,12 +72,12 @@
     "sha256": "7163472217a2390f5bcbe3b61a96963976f7b7bd84d960b8d926f35b9cbecf28"
   },
   "elf-launcher/default": {
-    "filename": "elf-launcher_v2.1.6.elf",
-    "version": "2.1.6",
-    "tag": "v2.1.6",
-    "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.6/elf-launcher.elf",
-    "size": 1457824,
-    "sha256": "5c4a9c3146cf7ac14ce0dab35358eb5ab9cd17c647735d9fcd0932913ac2a9d2"
+    "filename": "elf-launcher_v2.1.7.elf",
+    "version": "2.1.7",
+    "tag": "v2.1.7",
+    "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf",
+    "size": 1646544,
+    "sha256": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9"
   },
   "elfldr/default": {
     "filename": "elfldr_v0.28.elf",
@@ -152,12 +152,12 @@
     "sha256": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922"
   },
   "ps5-payload-manager/default": {
-    "filename": "ps5-payload-manager_v0.6.5.elf",
-    "version": "0.6.5",
-    "tag": "v0.6.5",
-    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
-    "size": 2861528,
-    "sha256": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+    "filename": "ps5-payload-manager_v0.6.6.elf",
+    "version": "0.6.6",
+    "tag": "v0.6.6",
+    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+    "size": 2845144,
+    "sha256": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
   },
   "ps5-pkg-manager/default": {
     "filename": "ps5-pkg-manager_v1.5.1.elf",
