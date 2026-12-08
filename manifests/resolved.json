@@ -88,12 +88,12 @@
     "sha256": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458"
   },
   "elfldr/itsPLK": {
-    "filename": "elfldr-itsPLK_v0.27-b57d0e9.elf",
-    "version": "0.27-b57d0e9",
-    "tag": "v0.27-b57d0e9",
-    "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.27-b57d0e9/elfldr-ps5-v0.27-b57d0e9.elf",
+    "filename": "elfldr-itsPLK_v0.28-8e1af35.elf",
+    "version": "0.28-8e1af35",
+    "tag": "v0.28-8e1af35",
+    "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.28-8e1af35/elfldr-ps5-v0.28-8e1af35.elf",
     "size": 394480,
-    "sha256": "116d023e9a6cb243d1d6c539b325bd0d140cc79de3afc3add5f34a98ccda4c93"
+    "sha256": "73949da600eaee2928fd2c59af264429d93156ffe7c237c3dec6107b82dfbf8f"
   },
   "etaHEN/EchoStretch": {
     "filename": "etaHEN-EchoStretch_v1.0b.bin",
@@ -232,12 +232,12 @@
     "sha256": "a86c3e69ed38656310b41af4f9221bdb2264ff4daf93fb4c2515fd54a216b701"
   },
   "ps5-webkit-autoloader/default": {
-    "filename": "ps5-webkit-autoloader_v0.8.4.elf",
-    "version": "0.8.4",
-    "tag": "v0.8.4",
-    "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-    "size": 1885440,
-    "sha256": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6"
+    "filename": "ps5-webkit-autoloader_v0.9.0.elf",
+    "version": "0.9.0",
+    "tag": "v0.9.0",
+    "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+    "size": 1819904,
+    "sha256": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe"
   },
   "ps5library-agent/default": {
     "filename": "ps5library-agent_v0.2.109.elf",

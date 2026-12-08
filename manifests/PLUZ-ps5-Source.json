@@ -179,11 +179,11 @@
     },
     {
       "name": "elfldr (itsPLK)",
-      "filename": "elfldr-itsPLK_v0.27-b57d0e9.elf",
-      "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.27-b57d0e9/elfldr-ps5-v0.27-b57d0e9.elf",
+      "filename": "elfldr-itsPLK_v0.28-8e1af35.elf",
+      "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.28-8e1af35/elfldr-ps5-v0.28-8e1af35.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "0.27-b57d0e9",
+      "version": "0.28-8e1af35",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -191,7 +191,7 @@
       "category": "Network",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "116d023e9a6cb243d1d6c539b325bd0d140cc79de3afc3add5f34a98ccda4c93"
+      "checksum": "73949da600eaee2928fd2c59af264429d93156ffe7c237c3dec6107b82dfbf8f"
     },
     {
       "name": "etaHEN (EchoStretch)",
@@ -467,11 +467,11 @@
     },
     {
       "name": "PS5 Webkit Autoloader",
-      "filename": "ps5-webkit-autoloader_v0.8.4.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "filename": "ps5-webkit-autoloader_v0.9.0.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
       "backup_url": null,
       "description": "Unified exploit autoloader -- umtx2 (FW 1.00-5.50), slopkit (9.00-12.00), p2jb (12.02-12.70).",
-      "version": "0.8.4",
+      "version": "0.9.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -479,7 +479,7 @@
       "category": "Kernel",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6"
+      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe"
     },
     {
       "name": "PS5Library Agent (rdiol12)",
