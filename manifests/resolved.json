@@ -144,12 +144,12 @@
     "sha256": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779"
   },
   "onionHEN/default": {
-    "filename": "onionHEN_v1.0.0-beta3.elf",
-    "version": "1.0.0-beta3",
-    "tag": "v1.0.0-beta3",
-    "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
-    "size": 4366920,
-    "sha256": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8"
+    "filename": "onionHEN_v1.0.0-beta4.elf",
+    "version": "1.0.0-beta4",
+    "tag": "v1.0.0-beta4",
+    "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+    "size": 1687880,
+    "sha256": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0"
   },
   "ps5-payload-manager/default": {
     "filename": "ps5-payload-manager_v0.6.6.elf",
