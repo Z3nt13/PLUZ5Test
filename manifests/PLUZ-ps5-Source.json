@@ -291,11 +291,11 @@
     },
     {
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta4.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "filename": "onionHEN_v1.0.0-beta5.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "1.0.0-beta4",
+      "version": "1.0.0-beta5",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -303,7 +303,7 @@
       "category": "Kernel",
       "author": "aydencharles",
       "author_url": "https://github.com/aydencharles",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0"
+      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051"
     },
     {
       "name": "PS5 Payload Manager",
