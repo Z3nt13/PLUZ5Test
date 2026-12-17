@@ -67,11 +67,11 @@
     },
     {
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta8.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
+      "filename": "onionHEN_v1.0.0-beta9.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "1.0.0-beta8",
+      "version": "1.0.0-beta9",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -79,7 +79,7 @@
       "category": "Kernel",
       "author": "aydencharles",
       "author_url": "https://github.com/aydencharles",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705"
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
     },
     {
       "name": "PS5 Webkit Autoloader",

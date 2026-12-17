@@ -227,11 +227,11 @@
     },
     {
       "name": "ftpsrv (ps5-payload-dev)",
-      "filename": "ftpsrv-ps5-payload_v0.22.elf",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "filename": "ftpsrv-ps5-payload_v0.23.elf",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "0.22",
+      "version": "0.23",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -239,7 +239,7 @@
       "category": "Network",
       "author": "ps5-payload-dev",
       "author_url": "https://github.com/ps5-payload-dev",
-      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757"
+      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
     },
     {
       "name": "HWInfo Bench",
@@ -291,11 +291,11 @@
     },
     {
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta8.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
+      "filename": "onionHEN_v1.0.0-beta9.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "1.0.0-beta8",
+      "version": "1.0.0-beta9",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -303,7 +303,7 @@
       "category": "Kernel",
       "author": "aydencharles",
       "author_url": "https://github.com/aydencharles",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705"
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
     },
     {
       "name": "PS5 Payload Manager",

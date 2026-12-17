@@ -112,12 +112,12 @@
     "sha256": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff"
   },
   "ftpsrv/ps5-payload": {
-    "filename": "ftpsrv-ps5-payload_v0.22.elf",
-    "version": "0.22",
-    "tag": "v0.22",
-    "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
-    "size": 192432,
-    "sha256": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757"
+    "filename": "ftpsrv-ps5-payload_v0.23.elf",
+    "version": "0.23",
+    "tag": "v0.23",
+    "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+    "size": 192728,
+    "sha256": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
   },
   "hwinfo-bench/default": {
     "filename": "hwinfo-bench_v0.1.elf",
@@ -144,12 +144,12 @@
     "sha256": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779"
   },
   "onionHEN/default": {
-    "filename": "onionHEN_v1.0.0-beta8.elf",
-    "version": "1.0.0-beta8",
-    "tag": "v1.0.0-beta8",
-    "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
-    "size": 1741208,
-    "sha256": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705"
+    "filename": "onionHEN_v1.0.0-beta9.elf",
+    "version": "1.0.0-beta9",
+    "tag": "v1.0.0-beta9",
+    "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+    "size": 1740264,
+    "sha256": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
   },
   "ps5-payload-manager/default": {
     "filename": "ps5-payload-manager_v0.6.6.elf",
