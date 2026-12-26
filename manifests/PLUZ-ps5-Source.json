@@ -131,11 +131,11 @@
     },
     {
       "name": "ELF Launcher (X-F1REBALL-X)",
-      "filename": "elf-launcher_v2.1.7.elf",
-      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf",
+      "filename": "elf-launcher_v2.1.8.elf",
+      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.8/elf-launcher.elf",
       "backup_url": null,
       "description": "port 1000",
-      "version": "2.1.7",
+      "version": "2.1.8",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -143,7 +143,7 @@
       "category": "File Management",
       "author": "X-F1REBALL-X",
       "author_url": "https://github.com/X-F1REBALL-X",
-      "checksum": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9"
+      "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61"
     },
     {
       "name": "elfldr",
