@@ -8,20 +8,20 @@
     "sha256": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52"
   },
   "CheatRunner/RDX": {
-    "filename": "CheatRunner-RDX_v0.18.1.elf",
-    "version": "0.18.1",
-    "tag": "v0.18.1",
-    "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+    "filename": "CheatRunner-RDX_v0.18.2.elf",
+    "version": "0.18.2",
+    "tag": "v0.18.2",
+    "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
     "size": 8289200,
-    "sha256": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8"
+    "sha256": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3"
   },
   "CheatRunner/default": {
-    "filename": "CheatRunner_v0.18.1.elf",
-    "version": "0.18.1",
-    "tag": "v0.18.1",
-    "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+    "filename": "CheatRunner_v0.18.2.elf",
+    "version": "0.18.2",
+    "tag": "v0.18.2",
+    "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
     "size": 8289200,
-    "sha256": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8"
+    "sha256": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3"
   },
   "ChronicLoader-PS5-Payload/default": {
     "filename": "ChronicLoader-PS5-Payload_v0.1.elf",
@@ -56,12 +56,12 @@
     "sha256": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345"
   },
   "ProsperoMgr/default": {
-    "filename": "ProsperoMgr_v1.2.1.elf",
-    "version": "1.2.1",
-    "tag": "v1.2.1",
-    "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-    "size": 9717896,
-    "sha256": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
+    "filename": "ProsperoMgr_v1.2.2.elf",
+    "version": "1.2.2",
+    "tag": "v1.2.2",
+    "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+    "size": 9566288,
+    "sha256": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1"
   },
   "elf-launcher/default": {
     "filename": "elf-launcher_v2.1.8.elf",
@@ -142,6 +142,30 @@
     "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
     "size": 1740264,
     "sha256": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
+  },
+  "poords4-rc/default": {
+    "filename": "poords4-rc_v0.3.1-beta.6.elf",
+    "version": "0.3.1-beta.6",
+    "tag": "v0.3.1-beta.6",
+    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
+    "size": 416192,
+    "sha256": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+  },
+  "poords4-status/default": {
+    "filename": "poords4-status_v0.3.1-beta.6.elf",
+    "version": "0.3.1-beta.6",
+    "tag": "v0.3.1-beta.6",
+    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
+    "size": 416192,
+    "sha256": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+  },
+  "poords4-stop/default": {
+    "filename": "poords4-stop_v0.3.1-beta.6.elf",
+    "version": "0.3.1-beta.6",
+    "tag": "v0.3.1-beta.6",
+    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
+    "size": 416192,
+    "sha256": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
   },
   "ps5-payload-manager/default": {
     "filename": "ps5-payload-manager_v0.6.6.elf",
