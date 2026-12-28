@@ -144,28 +144,28 @@
     "sha256": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
   },
   "poords4-rc/default": {
-    "filename": "poords4-rc_v0.3.1-beta.6.elf",
-    "version": "0.3.1-beta.6",
-    "tag": "v0.3.1-beta.6",
-    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
-    "size": 416192,
-    "sha256": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+    "filename": "poords4-rc_v0.3.1-beta.7.elf",
+    "version": "0.3.1-beta.7",
+    "tag": "v0.3.1-beta.7",
+    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
+    "size": 432800,
+    "sha256": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
   },
   "poords4-status/default": {
-    "filename": "poords4-status_v0.3.1-beta.6.elf",
-    "version": "0.3.1-beta.6",
-    "tag": "v0.3.1-beta.6",
-    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
-    "size": 416192,
-    "sha256": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+    "filename": "poords4-status_v0.3.1-beta.7.elf",
+    "version": "0.3.1-beta.7",
+    "tag": "v0.3.1-beta.7",
+    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
+    "size": 432800,
+    "sha256": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
   },
   "poords4-stop/default": {
-    "filename": "poords4-stop_v0.3.1-beta.6.elf",
-    "version": "0.3.1-beta.6",
-    "tag": "v0.3.1-beta.6",
-    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
-    "size": 416192,
-    "sha256": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+    "filename": "poords4-stop_v0.3.1-beta.7.elf",
+    "version": "0.3.1-beta.7",
+    "tag": "v0.3.1-beta.7",
+    "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
+    "size": 432800,
+    "sha256": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
   },
   "ps5-payload-manager/default": {
     "filename": "ps5-payload-manager_v0.6.6.elf",

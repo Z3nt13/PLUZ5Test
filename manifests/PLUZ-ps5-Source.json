@@ -291,11 +291,11 @@
     },
     {
       "name": "PoorDS4 (rc38)",
-      "filename": "poords4-rc_v0.3.1-beta.6.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
+      "filename": "poords4-rc_v0.3.1-beta.7.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
       "backup_url": null,
       "description": "sibling tool -- see docs/rename-map.md",
-      "version": "0.3.1-beta.6",
+      "version": "0.3.1-beta.7",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -303,15 +303,15 @@
       "category": "System Utility",
       "author": "ItsBlurf",
       "author_url": "https://github.com/ItsBlurf",
-      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+      "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
     },
     {
       "name": "PoorDS4 (status)",
-      "filename": "poords4-status_v0.3.1-beta.6.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
+      "filename": "poords4-status_v0.3.1-beta.7.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
       "backup_url": null,
       "description": "sibling tool -- see docs/rename-map.md",
-      "version": "0.3.1-beta.6",
+      "version": "0.3.1-beta.7",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -319,15 +319,15 @@
       "category": "System Utility",
       "author": "ItsBlurf",
       "author_url": "https://github.com/ItsBlurf",
-      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+      "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
     },
     {
       "name": "PoorDS4 (stop)",
-      "filename": "poords4-stop_v0.3.1-beta.6.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
+      "filename": "poords4-stop_v0.3.1-beta.7.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
       "backup_url": null,
       "description": "sibling tool -- see docs/rename-map.md",
-      "version": "0.3.1-beta.6",
+      "version": "0.3.1-beta.7",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -335,7 +335,7 @@
       "category": "System Utility",
       "author": "ItsBlurf",
       "author_url": "https://github.com/ItsBlurf",
-      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0"
+      "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
     },
     {
       "name": "PS5 Payload Manager",
