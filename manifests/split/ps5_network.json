@@ -19,11 +19,11 @@
     },
     {
       "name": "elfldr (itsPLK)",
-      "filename": "elfldr-itsPLK_v0.28-8e1af35.elf",
-      "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.28-8e1af35/elfldr-ps5-v0.28-8e1af35.elf",
+      "filename": "elfldr-itsPLK_v0.28.1-8e1af35.elf",
+      "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.28.1-8e1af35/elfldr-ps5-v0.28.1-8e1af35.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "0.28-8e1af35",
+      "version": "0.28.1-8e1af35",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -31,7 +31,7 @@
       "category": "Network",
       "author": "itsPLK",
       "author_url": "https://github.com/itsPLK",
-      "checksum": "73949da600eaee2928fd2c59af264429d93156ffe7c237c3dec6107b82dfbf8f"
+      "checksum": "5fb7a8a0d21a62685272ecf8db96c8176add93db01974aca2150dcd7ddd2931e"
     },
     {
       "name": "ftpsrv (ps5-payload-dev)",

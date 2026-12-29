@@ -80,12 +80,12 @@
     "sha256": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458"
   },
   "elfldr/itsPLK": {
-    "filename": "elfldr-itsPLK_v0.28-8e1af35.elf",
-    "version": "0.28-8e1af35",
-    "tag": "v0.28-8e1af35",
-    "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.28-8e1af35/elfldr-ps5-v0.28-8e1af35.elf",
+    "filename": "elfldr-itsPLK_v0.28.1-8e1af35.elf",
+    "version": "0.28.1-8e1af35",
+    "tag": "v0.28.1-8e1af35",
+    "url": "https://github.com/itsPLK/ps5-elfldr/releases/download/v0.28.1-8e1af35/elfldr-ps5-v0.28.1-8e1af35.elf",
     "size": 394480,
-    "sha256": "73949da600eaee2928fd2c59af264429d93156ffe7c237c3dec6107b82dfbf8f"
+    "sha256": "5fb7a8a0d21a62685272ecf8db96c8176add93db01974aca2150dcd7ddd2931e"
   },
   "etaHEN/EchoStretch": {
     "filename": "etaHEN-EchoStretch_v1.0b.bin",
@@ -168,20 +168,20 @@
     "sha256": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
   },
   "ps5-payload-manager/default": {
-    "filename": "ps5-payload-manager_v0.6.6.elf",
-    "version": "0.6.6",
-    "tag": "v0.6.6",
-    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+    "filename": "ps5-payload-manager_v0.6.7.elf",
+    "version": "0.6.7",
+    "tag": "v0.6.7",
+    "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
     "size": 2845144,
-    "sha256": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+    "sha256": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb"
   },
   "ps5-pkg-manager/default": {
-    "filename": "ps5-pkg-manager_v1.5.1.elf",
-    "version": "1.5.1",
-    "tag": "v1.5.1",
-    "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
+    "filename": "ps5-pkg-manager_v1.5.2.elf",
+    "version": "1.5.2",
+    "tag": "v1.5.2",
+    "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
     "size": 1988168,
-    "sha256": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca"
+    "sha256": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4"
   },
   "ps5-self-decrypter-full-system/default": {
     "filename": "ps5-self-decrypter-full-system_v0.5.2.elf",
@@ -248,12 +248,12 @@
     "sha256": "a86c3e69ed38656310b41af4f9221bdb2264ff4daf93fb4c2515fd54a216b701"
   },
   "ps5-webkit-autoloader/default": {
-    "filename": "ps5-webkit-autoloader_v0.9.0.elf",
-    "version": "0.9.0",
-    "tag": "v0.9.0",
-    "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+    "filename": "ps5-webkit-autoloader_v0.9.1.elf",
+    "version": "0.9.1",
+    "tag": "v0.9.1",
+    "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
     "size": 1819904,
-    "sha256": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe"
+    "sha256": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904"
   },
   "ps5library-agent/default": {
     "filename": "ps5library-agent_v0.2.109.elf",
