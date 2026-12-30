@@ -275,11 +275,11 @@
     },
     {
       "name": "onionHEN",
-      "filename": "onionHEN_v1.0.0-beta9.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "filename": "onionHEN_v1.1.0.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
       "backup_url": null,
       "description": "unset -- fill in from release notes",
-      "version": "1.0.0-beta9",
+      "version": "1.1.0",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -287,7 +287,7 @@
       "category": "Kernel",
       "author": "aydencharles",
       "author_url": "https://github.com/aydencharles",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67"
     },
     {
       "name": "PoorDS4 (rc38)",
